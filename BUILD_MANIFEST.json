@@ -1,0 +1,11 @@
+{
+  "node": "PlanetaryAgents",
+  "repo": "FacePrintPay/PlanetaryAgents",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/PlanetaryAgents_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 22,
+  "ts": "2026-12-16T12:58:17Z"
+}
